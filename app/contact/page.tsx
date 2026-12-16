@@ -15,7 +15,7 @@ export default function ContactPage() {
     {
       icon: Phone,
       title: "Phone",
-      primary: "+7 775 357 3822",
+      primary: "+7 775 302 9376",
       description: "Speak directly with our customer service team",
     },
     {

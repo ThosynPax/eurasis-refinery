@@ -15,7 +15,7 @@ export function Footer() {
               <strong className="text-foreground">Security Notice:</strong> If you receive suspicious communications
               claiming to be from Eurasia Energy, do not respond or provide any information. Contact us immediately at{" "}
               <strong>security@eurasiarefinery.com</strong> or call our fraud hotline:{" "}
-              <strong>+7 775 357 3822</strong>
+              <strong>+7 775 302 9376</strong>
             </p>
           </div>
         </div>
@@ -114,7 +114,7 @@ export function Footer() {
              <div className="space-y-2 text-sm">
               <div className="flex items-center space-x-2 text-muted-foreground">
                 <Phone className="h-4 w-4" />
-                <span>+7 775 357 3822</span>
+                <span>+7 775 302 9376</span>
               </div>
               <div className="flex items-center space-x-2 text-muted-foreground">
                 <Mail className="h-4 w-4" />
